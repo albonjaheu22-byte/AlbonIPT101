@@ -1,0 +1,11 @@
+﻿<Application x:Class="MyWPF.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:MyWPF"
+             xmlns:components="clr-namespace:MyWPF.Components">
+    <Application.Resources>
+        <components:BoolToVisibilityConverter x:Key="BoolToVisibilityConverter"/>
+        <components:InverseBoolToVisibilityConverter x:Key="InverseBoolToVisibilityConverter"/>
+        <components:BoolToEditModeConverter x:Key="BoolToEditModeConverter"/>
+    </Application.Resources>
+</Application>
